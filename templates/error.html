@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Error - AI Work Sync</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; padding: 50px; }
+        h1 { color: #ff6b6b; }
+        a { color: #4a6fa5; text-decoration: none; }
+        .container { max-width: 600px; margin: 0 auto; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Error {% if error_code %}{{ error_code }}{% endif %}</h1>
+        <p>{{ error_message }}</p>
+        <p><a href="/">Return to Homepage</a></p>
+    </div>
+</body>
+</html>
